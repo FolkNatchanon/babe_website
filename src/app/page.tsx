@@ -73,30 +73,30 @@ function CountUpTimer({ startDate }: { startDate: string }) {
   }, [startDate]);
 
   return (
-    <div className="flex gap-4 sm:gap-6 mt-8 justify-center text-center">
+    <div className="flex gap-2 sm:gap-4 md:gap-6 mt-6 sm:mt-8 justify-center text-center items-center">
       <div className="flex flex-col items-center">
-        <span className="text-3xl sm:text-4xl font-semibold">{timePassed.years}</span>
-        <span className="text-xs sm:text-sm text-gray-500 mt-1 uppercase tracking-wider">Years</span>
+        <span className="text-2xl sm:text-4xl md:text-5xl font-semibold tabular-nums">{timePassed.years}</span>
+        <span className="text-[10px] sm:text-xs md:text-sm text-gray-500 mt-1 md:mt-2 uppercase tracking-wider">Years</span>
       </div>
-      <div className="text-3xl sm:text-4xl font-light text-gray-300">:</div>
+      <div className="text-xl sm:text-3xl md:text-4xl font-light text-gray-300 mb-4 sm:mb-5 md:mb-6">:</div>
       <div className="flex flex-col items-center">
-        <span className="text-3xl sm:text-4xl font-semibold">{timePassed.days}</span>
-        <span className="text-xs sm:text-sm text-gray-500 mt-1 uppercase tracking-wider">Days</span>
+        <span className="text-2xl sm:text-4xl md:text-5xl font-semibold tabular-nums">{timePassed.days}</span>
+        <span className="text-[10px] sm:text-xs md:text-sm text-gray-500 mt-1 md:mt-2 uppercase tracking-wider">Days</span>
       </div>
-      <div className="text-3xl sm:text-4xl font-light text-gray-300">:</div>
+      <div className="text-xl sm:text-3xl md:text-4xl font-light text-gray-300 mb-4 sm:mb-5 md:mb-6">:</div>
       <div className="flex flex-col items-center">
-        <span className="text-3xl sm:text-4xl font-semibold">{timePassed.hours.toString().padStart(2, '0')}</span>
-        <span className="text-xs sm:text-sm text-gray-500 mt-1 uppercase tracking-wider">Hours</span>
+        <span className="text-2xl sm:text-4xl md:text-5xl font-semibold tabular-nums">{timePassed.hours.toString().padStart(2, '0')}</span>
+        <span className="text-[10px] sm:text-xs md:text-sm text-gray-500 mt-1 md:mt-2 uppercase tracking-wider">Hours</span>
       </div>
-      <div className="text-3xl sm:text-4xl font-light text-gray-300">:</div>
+      <div className="text-xl sm:text-3xl md:text-4xl font-light text-gray-300 mb-4 sm:mb-5 md:mb-6">:</div>
       <div className="flex flex-col items-center">
-        <span className="text-3xl sm:text-4xl font-semibold">{timePassed.minutes.toString().padStart(2, '0')}</span>
-        <span className="text-xs sm:text-sm text-gray-500 mt-1 uppercase tracking-wider">Mins</span>
+        <span className="text-2xl sm:text-4xl md:text-5xl font-semibold tabular-nums">{timePassed.minutes.toString().padStart(2, '0')}</span>
+        <span className="text-[10px] sm:text-xs md:text-sm text-gray-500 mt-1 md:mt-2 uppercase tracking-wider">Mins</span>
       </div>
-      <div className="text-3xl sm:text-4xl font-light text-gray-300">:</div>
+      <div className="text-xl sm:text-3xl md:text-4xl font-light text-gray-300 mb-4 sm:mb-5 md:mb-6">:</div>
       <div className="flex flex-col items-center">
-        <span className="text-3xl sm:text-4xl font-semibold w-[4ch] text-left tabular-nums">{timePassed.seconds.toString().padStart(2, '0')}</span>
-        <span className="text-xs sm:text-sm text-gray-500 mt-1 uppercase tracking-wider">Secs</span>
+        <span className="text-2xl sm:text-4xl md:text-5xl font-semibold tabular-nums min-w-[3.5ch] sm:min-w-[4ch] md:min-w-[4ch] text-center">{timePassed.seconds.toString().padStart(2, '0')}</span>
+        <span className="text-[10px] sm:text-xs md:text-sm text-gray-500 mt-1 md:mt-2 uppercase tracking-wider">Secs</span>
       </div>
     </div>
   );
@@ -301,15 +301,15 @@ export default function Home() {
         transition={{ duration: 0.8 }}
         className="w-full flex justify-center bg-[#fffdf7] text-[#1a1a1a]"
       >
-        <main className="w-full max-w-xl mx-auto flex flex-col pt-10 pb-32 overflow-x-hidden">
+        <main className="w-full max-w-sm sm:max-w-2xl md:max-w-4xl lg:max-w-6xl mx-auto flex flex-col pt-6 sm:pt-10 pb-20 sm:pb-32 overflow-x-hidden">
 
           {/* Section 1: Hero */}
           <motion.section
-            className="min-h-[80vh] flex flex-col items-center justify-center text-center p-8 w-full"
+            className="min-h-[80vh] flex flex-col items-center justify-center text-center p-4 sm:p-8 w-full"
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
           >
-            <p className="text-lg text-gray-500 mt-2 tracking-wide">3 มีนาคม 2003</p>
-            <h1 className="text-4xl sm:text-5xl font-semibold tracking-tight mt-3">
+            <p className="text-base sm:text-lg md:text-xl text-gray-500 mt-2 tracking-wide">3 มีนาคม 2003</p>
+            <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tight mt-2 sm:mt-4">
               ความบรรลัยเกิดขึ้นต่อโลก
             </h1>
 
@@ -317,7 +317,7 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5, duration: 0.8 }}
-              className="mt-12 bg-white/50 backdrop-blur-sm p-6 rounded-3xl border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)]"
+              className="mt-8 sm:mt-12 md:mt-16 bg-white/50 backdrop-blur-sm px-4 py-6 sm:p-8 md:p-10 lg:p-12 rounded-[2rem] border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] w-full max-w-[95%] sm:max-w-none mx-auto"
             >
               <CountUpTimer startDate="2003-03-03T00:00:00" />
             </motion.div>
@@ -325,24 +325,24 @@ export default function Home() {
 
           {/* Section 2: Photo Timeline */}
           <motion.section
-            className="min-h-[70vh] flex flex-col items-center justify-center p-8 w-full"
+            className="min-h-[70vh] md:min-h-[80vh] flex flex-col items-center justify-center p-4 sm:p-8 w-full"
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
           >
             <div
-              className="flex gap-4 sm:gap-8 justify-center items-center cursor-pointer transition-all"
+              className="flex gap-3 sm:gap-6 md:gap-10 lg:gap-16 justify-center items-center cursor-pointer transition-all w-full px-2"
               onClick={() => setPhotoStage(2)}
             >
               {/* Photo 1: เบบี้มุก */}
               <motion.div
                 layout
                 transition={{ ease: "easeOut", duration: 0.5 }}
-                className="w-36 h-48 sm:w-56 sm:h-72 rounded-3xl bg-white border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex flex-col items-center justify-center overflow-hidden relative hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-1"
+                className="w-40 h-52 sm:w-56 sm:h-72 md:w-72 md:h-96 lg:w-[22rem] lg:h-[30rem] rounded-2xl sm:rounded-3xl bg-white border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex flex-col items-center justify-center overflow-hidden relative hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-1"
               >
                 <div className="flex-1 w-full relative bg-gray-50/50">
                   <Image src="/photo-2003.jpg" alt="เบบี้มุก" fill className="object-cover" />
                 </div>
-                <div className="pb-4 sm:pb-6 pt-4 bg-white relative z-10 w-full text-center">
-                  <p className="text-sm sm:text-base font-medium tracking-wide">
+                <div className="pb-4 sm:pb-6 md:pb-8 pt-4 md:pt-6 bg-white relative z-10 w-full text-center">
+                  <p className="text-sm sm:text-base md:text-lg lg:text-xl font-medium tracking-wide">
                     น้องมุก
                   </p>
                 </div>
@@ -356,13 +356,13 @@ export default function Home() {
                     initial={{ opacity: 0, scale: 0.8, x: -20 }}
                     animate={{ opacity: 1, scale: 1, x: 0 }}
                     transition={{ ease: "easeOut", duration: 0.5 }}
-                    className="w-36 h-48 sm:w-56 sm:h-72 rounded-3xl bg-white border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex flex-col items-center justify-center overflow-hidden relative hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-1"
+                    className="w-40 h-52 sm:w-56 sm:h-72 md:w-72 md:h-96 lg:w-[22rem] lg:h-[30rem] rounded-2xl sm:rounded-3xl bg-white border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex flex-col items-center justify-center overflow-hidden relative hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-1"
                   >
                     <div className="flex-1 w-full relative bg-gray-50/50">
                       <Image src="/photo-2026.jpg" alt="เมกามุก" fill className="object-cover" />
                     </div>
-                    <div className="pb-4 sm:pb-6 pt-4 bg-white relative z-10 w-full text-center">
-                      <p className="text-sm sm:text-base font-medium tracking-wide">
+                    <div className="pb-4 sm:pb-6 md:pb-8 pt-4 md:pt-6 bg-white relative z-10 w-full text-center">
+                      <p className="text-sm sm:text-base md:text-lg lg:text-xl font-medium tracking-wide">
                         พี่มุก
                       </p>
                     </div>
@@ -386,19 +386,19 @@ export default function Home() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.8, duration: 0.5 }}
-                  className="mt-12 flex flex-col items-center gap-4 w-full"
+                  className="mt-12 md:mt-16 flex flex-col items-center gap-4 w-full"
                 >
-                  <p className="text-lg font-medium text-gray-700">ตอนไหนน่ารักกว่ากันรึ?</p>
-                  <div className="flex gap-4 sm:gap-6">
+                  <p className="text-lg md:text-xl lg:text-2xl font-medium text-gray-700">ตอนไหนน่ารักกว่ากันรึ?</p>
+                  <div className="flex gap-4 sm:gap-6 md:gap-8 mt-2">
                     <button
                       onClick={() => setShowWrongAnswer(true)}
-                      className="px-6 py-2.5 rounded-full bg-white border border-gray-200 text-[#1a1a1a] font-medium shadow-sm hover:bg-gray-50 active:scale-95 transition-all text-sm sm:text-base"
+                      className="px-6 sm:px-8 py-2.5 sm:py-3 md:py-4 md:px-10 rounded-full bg-white border border-gray-200 text-[#1a1a1a] font-medium shadow-sm hover:bg-gray-50 active:scale-95 transition-all text-sm sm:text-base md:text-lg"
                     >
                       น้องมุก
                     </button>
                     <button
                       onClick={() => setShowWrongAnswer(true)}
-                      className="px-6 py-2.5 rounded-full bg-[#1a1a1a] text-white font-medium shadow-sm hover:bg-black active:scale-95 transition-all text-sm sm:text-base"
+                      className="px-6 sm:px-8 py-2.5 sm:py-3 md:py-4 md:px-10 rounded-full bg-[#1a1a1a] text-white font-medium shadow-sm hover:bg-black active:scale-95 transition-all text-sm sm:text-base md:text-lg"
                     >
                       พี่มุก
                     </button>
@@ -442,11 +442,11 @@ export default function Home() {
 
           {/* Section 4: Chat Interactive */}
           <motion.section
-            className="min-h-[80vh] flex flex-col items-center justify-center p-6 w-full"
+            className="min-h-[80vh] md:min-h-[90vh] flex flex-col items-center justify-center p-4 sm:p-6 w-full"
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
           >
-            <div className="w-full max-w-md bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 overflow-hidden flex flex-col h-[500px]">
-              <div className="bg-white/80 backdrop-blur-md py-4 text-center border-b border-gray-100 font-medium text-sm tracking-wide z-10 sticky top-0">
+            <div className="w-full max-w-sm sm:max-w-md md:max-w-2xl lg:max-w-3xl bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 overflow-hidden flex flex-col h-[60vh] md:h-[70vh] lg:h-[800px] max-h-[800px]">
+              <div className="bg-white/80 backdrop-blur-md py-4 md:py-6 text-center border-b border-gray-100 font-medium text-sm md:text-base lg:text-lg tracking-wide z-10 sticky top-0">
                 มารับคำอวยพรคับน้อง
               </div>
 
@@ -480,15 +480,15 @@ export default function Home() {
                     onClick={handleSend}
                     value={""}
                     placeholder={messageIndex < presetMessages.length ? "อย่ากดนะเขิน" : "หมดแล้วน้องเลิกกดได้ละ"}
-                    className="w-full bg-gray-50 border border-gray-200 rounded-full py-3.5 pl-5 pr-14 text-[15px] tracking-wide focus:outline-none focus:ring-1 focus:ring-gray-300 transition-all font-sans placeholder:text-gray-400 cursor-pointer"
+                    className="w-full bg-gray-50 border border-gray-200 rounded-full py-3.5 md:py-4 lg:py-5 pl-5 md:pl-6 pr-14 md:pr-16 text-[15px] md:text-lg tracking-wide focus:outline-none focus:ring-1 focus:ring-gray-300 transition-all font-sans placeholder:text-gray-400 cursor-pointer"
                   />
                   <button
                     type="button"
                     onClick={handleSend}
                     disabled={messageIndex >= presetMessages.length}
-                    className="absolute right-2 p-2.5 bg-[#1a1a1a] text-white rounded-full disabled:opacity-30 transition-all hover:bg-black active:scale-95"
+                    className="absolute right-2 md:right-3 p-2.5 md:p-3 bg-[#1a1a1a] text-white rounded-full disabled:opacity-30 transition-all hover:bg-black active:scale-95"
                   >
-                    <Send className="w-4 h-4" />
+                    <Send className="w-4 h-4 md:w-5 md:h-5" />
                   </button>
                 </form>
               </div>
@@ -498,10 +498,10 @@ export default function Home() {
 
           {/* Section 5: Ending */}
           <motion.section
-            className="min-h-[80vh] flex flex-col items-center justify-center text-center p-8 w-full relative overflow-hidden"
+            className="min-h-[80vh] flex flex-col items-center justify-center text-center p-4 sm:p-8 w-full relative overflow-hidden"
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
           >
-            <div className="text-xl sm:text-2xl leading-[2] text-gray-700 tracking-wide font-light z-10 relative mt-16">
+            <div className="text-xl sm:text-2xl md:text-3xl lg:text-4xl leading-[2] text-gray-700 tracking-wide font-light z-10 relative mt-16 md:mt-24">
               <p>ขอบคุณบี๋นะ</p>
               <p>ที่เกิดมาให้ชั้นรัก</p>
               <p>อยู่ให้รักแบบนี้ไปนานๆเน้อ</p>
@@ -534,13 +534,13 @@ export default function Home() {
                     initial={{ rotateY: 90, opacity: 0, scale: 0.5 }}
                     animate={{ rotateY: 0, opacity: 1, scale: 1 }}
                     transition={{ type: "spring", damping: 20, stiffness: 100 }}
-                    className="relative group mt-8 mb-16"
+                    className="relative group mt-8 sm:mt-12 md:mt-16 mb-16 sm:mb-24"
                   >
-                    <div className="w-48 h-64 sm:w-64 sm:h-80 rounded-xl bg-white p-3 pb-8 shadow-[0_10px_40px_rgba(0,0,0,0.1)] rotate-[-2deg] hover:rotate-0 transition-transform duration-300">
+                    <div className="w-56 h-72 sm:w-64 sm:h-80 md:w-80 md:h-[26rem] lg:w-96 lg:h-[32rem] rounded-xl md:rounded-2xl bg-white p-3 sm:p-4 md:p-5 pb-8 sm:pb-12 md:pb-16 shadow-[0_10px_40px_rgba(0,0,0,0.1)] rotate-[-2deg] hover:rotate-0 transition-transform duration-300">
                       <div className="relative w-full h-full rounded shadow-inner overflow-hidden">
                         <Image src="/photo-end.jpg" alt="ของขวัญพิเศษ" fill className="object-cover" />
                       </div>
-                      <p className="absolute bottom-2 inset-x-0 text-center text-xs font-handwriting text-gray-600">อิอิ ♡</p>
+                      <p className="absolute bottom-2 md:bottom-4 inset-x-0 text-center text-sm md:text-base lg:text-lg font-handwriting text-gray-600">อิอิ ♡</p>
                     </div>
                     <motion.div
                       initial={{ scale: 0 }}
